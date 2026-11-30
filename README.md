@@ -47,3 +47,9 @@ silencing the alert any other way silences the screen as well.
 Creates a callable script that plays a specific tone on one or more ZSE50
 siren devices. Create one script instance per alert sound you need and call
 it from other automations — no helper entities required.
+
+## Dependency updates
+
+[Renovate](https://docs.renovatebot.com) (`renovate.json`) opens pull
+requests for the GitHub Actions in the version-bump workflow, pinned by
+digest.
