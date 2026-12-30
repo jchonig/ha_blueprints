@@ -3,7 +3,7 @@ blueprint:
   description: |
     📲 Notifies you when a door or window is left open.
 
-    🚀 Version 2026.12.30.2
+    🚀 Version 2026.12.30.3
 
     Are you tired of worrying about open doors or windows? This blueprint has got you covered! It's designed to send you a prompt notification when a door or window remains open for a specified duration.
 
