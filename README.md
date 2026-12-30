@@ -4,6 +4,20 @@ My collection of Home Assistant blueprints.
 
 ## Automations
 
+### Contact Sensor Left Open Notification
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https://github.com/jchonig/ha_blueprints/blob/main/automations/contact-sensor-left-open-notification.yaml)
+
+Send a phone notification when a door, window, or other
+`binary_sensor` or `input_boolean` stays in its issue state for a set
+time, optionally repeating it until resolved, and clear it when the
+sensor returns to normal. Supports several notify services, an extra
+condition, and custom actions on open and close. Cloned from
+[Raukze's blueprint](https://gist.github.com/Raukze/27fe0c6bf6d91b8ae2ab5e11880509ba);
+see the
+[community post](https://community.home-assistant.io/t/contact-sensor-door-or-window-left-open-notification/652571)
+for details.
+
 ### Daylight Saving Sync
 
 [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https://github.com/jchonig/ha_blueprints/blob/main/automations/dst_sync.yaml)
