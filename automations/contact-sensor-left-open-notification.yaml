@@ -11,7 +11,7 @@ blueprint:
     📖 For Details see this [Blog post](https://community.home-assistant.io/t/contact-sensor-door-or-window-left-open-notification/652571)
 
   domain: automation
-  source_url: https://gist.github.com/Raukze/27fe0c6bf6d91b8ae2ab5e11880509ba
+  source_url: https://github.com/jchonig/ha_blueprints/blob/main/automations/contact-sensor-left-open-notification.yaml
   input:
     trigger_entity:
       name: 🤖 Entity
